@@ -52,8 +52,9 @@ Or serve `game/` with any static file server and open `game/index.html`.
 
 ## Layout
 
-- `main.ts` — the make.fun program: copies `game/` and `screenshots/` to the output and
-  writes `dossier.json` (unchanged starter program)
+- `main.ts` — the make.fun program: validates the whole entry (game tree, no-network
+  rule, module graph, screenshots by magic bytes, shots.json, scorer caps) and only then
+  copies `game/` and `screenshots/` to the output and writes `dossier.json`
 - `vendor/makefun-game.ts` — vendored make.fun library, unchanged from the kit
 - `game/` — the playable game (`index.html` + `src/*.js`, ES modules, no libraries)
 - `screenshots/` — real renders of the game's own code
